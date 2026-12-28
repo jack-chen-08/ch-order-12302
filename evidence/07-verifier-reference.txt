@@ -1,0 +1,6 @@
+复跑命令：python3 -m pytest verifier/test_visual_coding.py -q
+期望末行：25 passed
+实跑 exit=0
+
+.........................                                                [100%]
+25 passed

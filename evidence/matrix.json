@@ -1,0 +1,176 @@
+{
+  "initial": {
+    "exit_code": 1,
+    "passed": "5",
+    "failed": "20",
+    "errors": "0",
+    "failed_names": [
+      "test_01_solution_files_present",
+      "test_02_boot_clean_and_dom_contract",
+      "test_03_state_matches_oracle_all_frames",
+      "test_04_readout_line_format",
+      "test_05_chart_series_matches_oracle",
+      "test_06_stats_match_oracle",
+      "test_07_scene_buttons_jump_to_first_frame",
+      "test_08_slider_scrub",
+      "test_09_play_advances_and_pauses",
+      "test_10_playback_speed_control",
+      "test_11_lang_toggle_bilingual",
+      "test_12_select_buttons_curve_focus",
+      "test_13_keyboard_shortcuts",
+      "test_14_pixel_determinism",
+      "test_15_export_png",
+      "test_16_scene_stagger_visible_in_pixels",
+      "test_17_distinct_colors",
+      "test_20_csv_mutation_changes_curve",
+      "test_21_fingerprint_ledger",
+      "test_23_no_console_errors_after_tour"
+    ],
+    "tail": "20 failed, 5 passed in 246.71s (0:04:06)",
+    "node": {
+      "exit_code": 1,
+      "pass": "0",
+      "fail": "-",
+      "tail": "缺 solution/tests/timeline.test.mjs"
+    },
+    "verdict": "FAIL"
+  },
+  "empty": {
+    "exit_code": 1,
+    "passed": "3",
+    "failed": "2",
+    "errors": "20",
+    "failed_names": [
+      "test_01_solution_files_present",
+      "test_20_csv_mutation_changes_curve"
+    ],
+    "tail": "2 failed, 3 passed, 20 errors in 16.74s",
+    "verdict": "FAIL"
+  },
+  "reference": {
+    "exit_code": 0,
+    "passed": "25",
+    "failed": "0",
+    "errors": "0",
+    "failed_names": [],
+    "tail": "25 passed in 21.35s",
+    "node": {
+      "exit_code": 0,
+      "pass": "29",
+      "fail": "0",
+      "tail": "# duration_ms 267.2687"
+    },
+    "verdict": "PASS"
+  },
+  "variant": {
+    "exit_code": 0,
+    "passed": "25",
+    "failed": "0",
+    "errors": "0",
+    "failed_names": [],
+    "tail": "25 passed in 22.71s",
+    "node": {
+      "exit_code": 0,
+      "pass": "29",
+      "fail": "0",
+      "tail": "# duration_ms 315.864801"
+    },
+    "verdict": "PASS"
+  },
+  "mutants": [
+    {
+      "id": "M1",
+      "title": "帧率写成 29 fps（总帧数变 1740，规格常量全错）",
+      "file": "solution/src/timeline.mjs",
+      "caught": true,
+      "failed": [
+        "test_02_boot_clean_and_dom_contract",
+        "test_03_state_matches_oracle_all_frames",
+        "test_04_readout_line_format",
+        "test_07_scene_buttons_jump_to_first_frame",
+        "test_08_slider_scrub",
+        "test_11_lang_toggle_bilingual",
+        "test_13_keyboard_shortcuts",
+        "test_14_pixel_determinism",
+        "test_16_scene_stagger_visible_in_pixels",
+        "test_21_fingerprint_ledger"
+      ],
+      "declared_hits": [
+        "test_03_state_matches_oracle_all_frames",
+        "test_04_readout_line_format"
+      ],
+      "verdict": "CAUGHT"
+    },
+    {
+      "id": "M2",
+      "title": "分拍一次全冒出来（镜首帧 beatsShown 就等于总数，逐件出现失效）",
+      "file": "solution/src/timeline.mjs",
+      "caught": true,
+      "failed": [
+        "test_03_state_matches_oracle_all_frames",
+        "test_04_readout_line_format",
+        "test_08_slider_scrub"
+      ],
+      "declared_hits": [
+        "test_03_state_matches_oracle_all_frames"
+      ],
+      "verdict": "CAUGHT"
+    },
+    {
+      "id": "M3",
+      "title": "字幕永远出中文（切 EN 只改读数行标签，字幕条不动）",
+      "file": "solution/src/timeline.mjs",
+      "caught": true,
+      "failed": [
+        "test_11_lang_toggle_bilingual",
+        "test_13_keyboard_shortcuts",
+        "test_14_pixel_determinism"
+      ],
+      "declared_hits": [
+        "test_11_lang_toggle_bilingual"
+      ],
+      "verdict": "CAUGHT"
+    },
+    {
+      "id": "M4",
+      "title": "曲线不插值（永远取采样点左端，reveal 前进时曲线是台阶不是斜坡）",
+      "file": "solution/src/data.mjs",
+      "caught": true,
+      "failed": [
+        "test_05_chart_series_matches_oracle",
+        "test_12_select_buttons_curve_focus"
+      ],
+      "declared_hits": [
+        "test_05_chart_series_matches_oracle"
+      ],
+      "verdict": "CAUGHT"
+    },
+    {
+      "id": "M5",
+      "title": "统计均值写死 41.8（改 CSV 不跟随，且脚本里出现素材数值字面量）",
+      "file": "solution/src/data.mjs",
+      "caught": true,
+      "failed": [
+        "test_06_stats_match_oracle",
+        "test_20_csv_mutation_changes_curve"
+      ],
+      "declared_hits": [
+        "test_06_stats_match_oracle"
+      ],
+      "verdict": "CAUGHT"
+    },
+    {
+      "id": "M6",
+      "title": "倍速不生效（播放循环忽略 speed，三档推进速度一样）",
+      "file": "solution/src/app.mjs",
+      "caught": true,
+      "failed": [
+        "test_10_playback_speed_control"
+      ],
+      "declared_hits": [
+        "test_10_playback_speed_control"
+      ],
+      "verdict": "CAUGHT"
+    }
+  ]
+}

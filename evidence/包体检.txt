@@ -1,0 +1,6 @@
+复跑命令：python3 -m pytest verifier/test_package.py -q
+期望末行：全部 passed
+实跑 exit=0
+
+.........                                                                [100%]
+9 passed

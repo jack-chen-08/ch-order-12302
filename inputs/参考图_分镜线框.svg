@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="2820" viewBox="0 0 1280 2820">
+<rect width="100%" height="100%" fill="#0a1420"/>
+<text x="48" y="44" fill="#eaf2ff" font-size="30" font-family="Noto Sans SC, sans-serif" font-weight="700">翱宇 D1 四轴航拍无人机 · 产品介绍片 分镜线框（9 镜）</text>
+<text x="48" y="76" fill="#5fe3c0" font-size="17" font-family="Noto Sans SC, sans-serif">30fps × 60s = 1800 帧（0..1799） · 1280×720 · 9 镜闭区间无缝 · 分拍起始帧见各镜 · 全部虚构脱敏</text>
+<rect x="24" y="108" width="1232" height="276" rx="14" fill="#0d1b2e" stroke="#22405e"/>
+<rect x="24" y="108" width="6" height="276" fill="#5fe3c0"/>
+<text x="52" y="152" fill="#eaf2ff" font-size="26" font-family="Noto Sans SC, sans-serif" font-weight="700">S1 · 开场</text>
+<text x="52" y="184" fill="#8fa6c4" font-size="16" font-family="DejaVu Sans Mono, monospace">帧 0..179（180 帧） · 分拍 [30, 120] · 分拍数 2</text>
+<text x="52" y="218" fill="#c9dcf0" font-size="17" font-family="Noto Sans SC, sans-serif">左上品牌 翱宇 D1 / 副标题 / 三枚要点卡；右侧四旋翼俯视示意旋转</text>
+<rect x="52" y="236" width="1176" height="118" rx="8" fill="#0a1624" stroke="#1e3a57"/>
+<text x="66" y="260" fill="#eaf2ff" font-size="15" font-family="Noto Sans SC, sans-serif">开场 标题区</text>
+<text x="1214" y="260" fill="#bfd8ee" font-size="14" text-anchor="end" font-family="DejaVu Sans Mono, monospace">S1 0000/1799</text>
+<circle cx="1028" cy="298" r="40" fill="none" stroke="#3b6e92" stroke-width="2"/>
+<circle cx="1028" cy="298" r="22" fill="none" stroke="#2a5675" stroke-width="2"/>
+<line x1="1028" y1="298" x2="1088" y2="270" stroke="#5fe3c0" stroke-width="2"/>
+<rect x="52" y="340" width="1176" height="14" rx="6" fill="#101c33"/>
+<rect x="52" y="340" width="6" height="14" fill="#5fe3c0"/>
+<text x="70" y="351" fill="#7f98b3" font-size="11" font-family="Noto Sans SC, sans-serif">双语字幕条 #101C33（zh / en 切换）</text>
+<rect x="24" y="408" width="1232" height="276" rx="14" fill="#0d1b2e" stroke="#22405e"/>
+<rect x="24" y="408" width="6" height="276" fill="#5fe3c0"/>
+<text x="52" y="452" fill="#eaf2ff" font-size="26" font-family="Noto Sans SC, sans-serif" font-weight="700">S2 · 四轴机臂</text>
+<text x="52" y="484" fill="#8fa6c4" font-size="16" font-family="DejaVu Sans Mono, monospace">帧 180..419（240 帧） · 分拍 [200, 300, 380] · 分拍数 3</text>
+<text x="52" y="518" fill="#c9dcf0" font-size="17" font-family="Noto Sans SC, sans-serif">左俯视 X 机臂 + 四旋翼；右四行机臂清单；底 展开尺寸 + 一键起飞</text>
+<rect x="52" y="536" width="1176" height="118" rx="8" fill="#0a1624" stroke="#1e3a57"/>
+<text x="66" y="560" fill="#eaf2ff" font-size="15" font-family="Noto Sans SC, sans-serif">四轴机臂 标题区</text>
+<text x="1214" y="560" fill="#bfd8ee" font-size="14" text-anchor="end" font-family="DejaVu Sans Mono, monospace">S2 0180/1799</text>
+<circle cx="1028" cy="598" r="40" fill="none" stroke="#3b6e92" stroke-width="2"/>
+<circle cx="1028" cy="598" r="22" fill="none" stroke="#2a5675" stroke-width="2"/>
+<line x1="1028" y1="598" x2="1088" y2="570" stroke="#5fe3c0" stroke-width="2"/>
+<rect x="52" y="640" width="1176" height="14" rx="6" fill="#101c33"/>
+<rect x="52" y="640" width="6" height="14" fill="#5fe3c0"/>
+<text x="70" y="651" fill="#7f98b3" font-size="11" font-family="Noto Sans SC, sans-serif">双语字幕条 #101C33（zh / en 切换）</text>
+<rect x="24" y="708" width="1232" height="276" rx="14" fill="#0d1b2e" stroke="#22405e"/>
+<rect x="24" y="708" width="6" height="276" fill="#5fe3c0"/>
+<text x="52" y="752" fill="#eaf2ff" font-size="26" font-family="Noto Sans SC, sans-serif" font-weight="700">S3 · 折叠收纳</text>
+<text x="52" y="784" fill="#8fa6c4" font-size="16" font-family="DejaVu Sans Mono, monospace">帧 420..659（240 帧） · 分拍 [440, 560, 620] · 分拍数 3</text>
+<text x="52" y="818" fill="#c9dcf0" font-size="17" font-family="Noto Sans SC, sans-serif">机臂随镜内进度收拢；三步折叠牌；右上折叠/展开尺寸</text>
+<rect x="52" y="836" width="1176" height="118" rx="8" fill="#0a1624" stroke="#1e3a57"/>
+<text x="66" y="860" fill="#eaf2ff" font-size="15" font-family="Noto Sans SC, sans-serif">折叠收纳 标题区</text>
+<text x="1214" y="860" fill="#bfd8ee" font-size="14" text-anchor="end" font-family="DejaVu Sans Mono, monospace">S3 0420/1799</text>
+<circle cx="1028" cy="898" r="40" fill="none" stroke="#3b6e92" stroke-width="2"/>
+<circle cx="1028" cy="898" r="22" fill="none" stroke="#2a5675" stroke-width="2"/>
+<line x1="1028" y1="898" x2="1088" y2="870" stroke="#5fe3c0" stroke-width="2"/>
+<rect x="52" y="940" width="1176" height="14" rx="6" fill="#101c33"/>
+<rect x="52" y="940" width="6" height="14" fill="#5fe3c0"/>
+<text x="70" y="951" fill="#7f98b3" font-size="11" font-family="Noto Sans SC, sans-serif">双语字幕条 #101C33（zh / en 切换）</text>
+<rect x="24" y="1008" width="1232" height="276" rx="14" fill="#0d1b2e" stroke="#22405e"/>
+<rect x="24" y="1008" width="6" height="276" fill="#5fe3c0"/>
+<text x="52" y="1052" fill="#eaf2ff" font-size="26" font-family="Noto Sans SC, sans-serif" font-weight="700">S4 · 续航曲线</text>
+<text x="52" y="1084" fill="#8fa6c4" font-size="16" font-family="DejaVu Sans Mono, monospace">帧 660..1019（360 帧） · 分拍 [700, 840, 960] · 分拍数 3</text>
+<text x="52" y="1118" fill="#c9dcf0" font-size="17" font-family="Noto Sans SC, sans-serif">8 条曲线（4 风速 × 2 模式）随 reveal 揭示；图例；标称 46.0 虚线</text>
+<rect x="52" y="1136" width="1176" height="118" rx="8" fill="#0a1624" stroke="#1e3a57"/>
+<text x="66" y="1160" fill="#eaf2ff" font-size="15" font-family="Noto Sans SC, sans-serif">续航曲线 标题区</text>
+<text x="1214" y="1160" fill="#bfd8ee" font-size="14" text-anchor="end" font-family="DejaVu Sans Mono, monospace">S4 0660/1799</text>
+<polyline points="112,1176 352,1186 612,1194 852,1202 1112,1210" fill="none" stroke="#3b6e92" stroke-width="1.5"/>
+<polyline points="112,1184 352,1194 612,1202 852,1210 1112,1218" fill="none" stroke="#3b6e92" stroke-width="1.5"/>
+<polyline points="112,1192 352,1202 612,1210 852,1218 1112,1226" fill="none" stroke="#3b6e92" stroke-width="1.5"/>
+<polyline points="112,1200 352,1210 612,1218 852,1226 1112,1234" fill="none" stroke="#3b6e92" stroke-width="1.5"/>
+<polyline points="112,1208 352,1218 612,1226 852,1234 1112,1242" fill="none" stroke="#3b6e92" stroke-width="1.5"/>
+<polyline points="112,1216 352,1226 612,1234 852,1242 1112,1250" fill="none" stroke="#3b6e92" stroke-width="1.5"/>
+<polyline points="112,1224 352,1234 612,1242 852,1250 1112,1258" fill="none" stroke="#3b6e92" stroke-width="1.5"/>
+<polyline points="112,1232 352,1242 612,1250 852,1258 1112,1266" fill="none" stroke="#3b6e92" stroke-width="1.5"/>
+<rect x="52" y="1240" width="1176" height="14" rx="6" fill="#101c33"/>
+<rect x="52" y="1240" width="6" height="14" fill="#5fe3c0"/>
+<text x="70" y="1251" fill="#7f98b3" font-size="11" font-family="Noto Sans SC, sans-serif">双语字幕条 #101C33（zh / en 切换）</text>
+<rect x="24" y="1308" width="1232" height="276" rx="14" fill="#0d1b2e" stroke="#22405e"/>
+<rect x="24" y="1308" width="6" height="276" fill="#5fe3c0"/>
+<text x="52" y="1352" fill="#eaf2ff" font-size="26" font-family="Noto Sans SC, sans-serif" font-weight="700">S5 · 四档风速</text>
+<text x="52" y="1384" fill="#8fa6c4" font-size="16" font-family="DejaVu Sans Mono, monospace">帧 1020..1319（300 帧） · 分拍 [1060, 1180, 1280] · 分拍数 3</text>
+<text x="52" y="1418" fill="#c9dcf0" font-size="17" font-family="Noto Sans SC, sans-serif">4 组双柱（均值）；偏差盒（对 46.0 标称）；巡航/运动图例</text>
+<rect x="52" y="1436" width="1176" height="118" rx="8" fill="#0a1624" stroke="#1e3a57"/>
+<text x="66" y="1460" fill="#eaf2ff" font-size="15" font-family="Noto Sans SC, sans-serif">四档风速 标题区</text>
+<text x="1214" y="1460" fill="#bfd8ee" font-size="14" text-anchor="end" font-family="DejaVu Sans Mono, monospace">S5 1020/1799</text>
+<rect x="172" y="1506" width="34" height="40" fill="#3b6e92"/>
+<rect x="216" y="1522" width="34" height="24" fill="#2a5675"/>
+<rect x="392" y="1506" width="34" height="46" fill="#3b6e92"/>
+<rect x="436" y="1522" width="34" height="29" fill="#2a5675"/>
+<rect x="612" y="1506" width="34" height="52" fill="#3b6e92"/>
+<rect x="656" y="1522" width="34" height="34" fill="#2a5675"/>
+<rect x="832" y="1506" width="34" height="58" fill="#3b6e92"/>
+<rect x="876" y="1522" width="34" height="39" fill="#2a5675"/>
+<rect x="52" y="1540" width="1176" height="14" rx="6" fill="#101c33"/>
+<rect x="52" y="1540" width="6" height="14" fill="#5fe3c0"/>
+<text x="70" y="1551" fill="#7f98b3" font-size="11" font-family="Noto Sans SC, sans-serif">双语字幕条 #101C33（zh / en 切换）</text>
+<rect x="24" y="1608" width="1232" height="276" rx="14" fill="#0d1b2e" stroke="#22405e"/>
+<rect x="24" y="1608" width="6" height="276" fill="#5fe3c0"/>
+<text x="52" y="1652" fill="#eaf2ff" font-size="26" font-family="Noto Sans SC, sans-serif" font-weight="700">S6 · 三项指标</text>
+<text x="52" y="1684" fill="#8fa6c4" font-size="16" font-family="DejaVu Sans Mono, monospace">帧 1320..1499（180 帧） · 分拍 [1350, 1420, 1470] · 分拍数 3</text>
+<text x="52" y="1718" fill="#c9dcf0" font-size="17" font-family="Noto Sans SC, sans-serif">三张指标卡：4K/60 云台、12 km 图传、10 m/s 抗风</text>
+<rect x="52" y="1736" width="1176" height="118" rx="8" fill="#0a1624" stroke="#1e3a57"/>
+<text x="66" y="1760" fill="#eaf2ff" font-size="15" font-family="Noto Sans SC, sans-serif">三项指标 标题区</text>
+<text x="1214" y="1760" fill="#bfd8ee" font-size="14" text-anchor="end" font-family="DejaVu Sans Mono, monospace">S6 1320/1799</text>
+<rect x="112" y="1774" width="300" height="66" rx="8" fill="#12283c" stroke="#24506f"/>
+<rect x="472" y="1774" width="300" height="66" rx="8" fill="#12283c" stroke="#24506f"/>
+<rect x="832" y="1774" width="300" height="66" rx="8" fill="#12283c" stroke="#24506f"/>
+<rect x="52" y="1840" width="1176" height="14" rx="6" fill="#101c33"/>
+<rect x="52" y="1840" width="6" height="14" fill="#5fe3c0"/>
+<text x="70" y="1851" fill="#7f98b3" font-size="11" font-family="Noto Sans SC, sans-serif">双语字幕条 #101C33（zh / en 切换）</text>
+<rect x="24" y="1908" width="1232" height="276" rx="14" fill="#0d1b2e" stroke="#22405e"/>
+<rect x="24" y="1908" width="6" height="276" fill="#5fe3c0"/>
+<text x="52" y="1952" fill="#eaf2ff" font-size="26" font-family="Noto Sans SC, sans-serif" font-weight="700">S7 · 图传避障</text>
+<text x="52" y="1984" fill="#8fa6c4" font-size="16" font-family="DejaVu Sans Mono, monospace">帧 1500..1639（140 帧） · 分拍 [1520, 1600] · 分拍数 2</text>
+<text x="52" y="2018" fill="#c9dcf0" font-size="17" font-family="Noto Sans SC, sans-serif">左 6 圈雷达 + 扫描线；右 六向传感六边形</text>
+<rect x="52" y="2036" width="1176" height="118" rx="8" fill="#0a1624" stroke="#1e3a57"/>
+<text x="66" y="2060" fill="#eaf2ff" font-size="15" font-family="Noto Sans SC, sans-serif">图传避障 标题区</text>
+<text x="1214" y="2060" fill="#bfd8ee" font-size="14" text-anchor="end" font-family="DejaVu Sans Mono, monospace">S7 1500/1799</text>
+<circle cx="1028" cy="2098" r="40" fill="none" stroke="#3b6e92" stroke-width="2"/>
+<circle cx="1028" cy="2098" r="22" fill="none" stroke="#2a5675" stroke-width="2"/>
+<line x1="1028" y1="2098" x2="1088" y2="2070" stroke="#5fe3c0" stroke-width="2"/>
+<rect x="52" y="2140" width="1176" height="14" rx="6" fill="#101c33"/>
+<rect x="52" y="2140" width="6" height="14" fill="#5fe3c0"/>
+<text x="70" y="2151" fill="#7f98b3" font-size="11" font-family="Noto Sans SC, sans-serif">双语字幕条 #101C33（zh / en 切换）</text>
+<rect x="24" y="2208" width="1232" height="276" rx="14" fill="#0d1b2e" stroke="#22405e"/>
+<rect x="24" y="2208" width="6" height="276" fill="#5fe3c0"/>
+<text x="52" y="2252" fill="#eaf2ff" font-size="26" font-family="Noto Sans SC, sans-serif" font-weight="700">S8 · 认证清单</text>
+<text x="52" y="2284" fill="#8fa6c4" font-size="16" font-family="DejaVu Sans Mono, monospace">帧 1640..1739（100 帧） · 分拍 [1660, 1710] · 分拍数 2</text>
+<text x="52" y="2318" fill="#c9dcf0" font-size="17" font-family="Noto Sans SC, sans-serif">左 自撰编号 AO-CERT-0627；右 随箱清单三件</text>
+<rect x="52" y="2336" width="1176" height="118" rx="8" fill="#0a1624" stroke="#1e3a57"/>
+<text x="66" y="2360" fill="#eaf2ff" font-size="15" font-family="Noto Sans SC, sans-serif">认证清单 标题区</text>
+<text x="1214" y="2360" fill="#bfd8ee" font-size="14" text-anchor="end" font-family="DejaVu Sans Mono, monospace">S8 1640/1799</text>
+<rect x="92" y="2372" width="420" height="70" rx="8" fill="#12283c" stroke="#5fe3c0"/>
+<text x="112" y="2414" fill="#5fe3c0" font-size="22" font-family="DejaVu Sans Mono, monospace">AO-CERT-0627</text>
+<rect x="552" y="2370" width="380" height="20" rx="6" fill="#12283c" stroke="#2a5675"/>
+<rect x="552" y="2396" width="380" height="20" rx="6" fill="#12283c" stroke="#2a5675"/>
+<rect x="552" y="2422" width="380" height="20" rx="6" fill="#12283c" stroke="#2a5675"/>
+<rect x="52" y="2440" width="1176" height="14" rx="6" fill="#101c33"/>
+<rect x="52" y="2440" width="6" height="14" fill="#5fe3c0"/>
+<text x="70" y="2451" fill="#7f98b3" font-size="11" font-family="Noto Sans SC, sans-serif">双语字幕条 #101C33（zh / en 切换）</text>
+<rect x="24" y="2508" width="1232" height="276" rx="14" fill="#0d1b2e" stroke="#22405e"/>
+<rect x="24" y="2508" width="6" height="276" fill="#5fe3c0"/>
+<text x="52" y="2552" fill="#eaf2ff" font-size="26" font-family="Noto Sans SC, sans-serif" font-weight="700">S9 · 收尾</text>
+<text x="52" y="2584" fill="#8fa6c4" font-size="16" font-family="DejaVu Sans Mono, monospace">帧 1740..1799（60 帧） · 分拍 [1760] · 分拍数 1</text>
+<text x="52" y="2618" fill="#c9dcf0" font-size="17" font-family="Noto Sans SC, sans-serif">落版：品牌 + 一句主张 + 九镜索引条</text>
+<rect x="52" y="2636" width="1176" height="118" rx="8" fill="#0a1624" stroke="#1e3a57"/>
+<text x="66" y="2660" fill="#eaf2ff" font-size="15" font-family="Noto Sans SC, sans-serif">收尾 标题区</text>
+<text x="1214" y="2660" fill="#bfd8ee" font-size="14" text-anchor="end" font-family="DejaVu Sans Mono, monospace">S9 1740/1799</text>
+<rect x="452" y="2676" width="400" height="60" rx="8" fill="#12283c" stroke="#5fe3c0"/>
+<rect x="52" y="2740" width="1176" height="14" rx="6" fill="#101c33"/>
+<rect x="52" y="2740" width="6" height="14" fill="#5fe3c0"/>
+<text x="70" y="2751" fill="#7f98b3" font-size="11" font-family="Noto Sans SC, sans-serif">双语字幕条 #101C33（zh / en 切换）</text>
+<text x="48" y="2810" fill="#6d849b" font-size="14" font-family="Noto Sans SC, sans-serif">线框仅示意版面分区与分拍层次，像素细节以参考成品与 rubric 为准；素材全部虚构。</text>
+</svg>

@@ -1,0 +1,34 @@
+{
+  "order": 12302,
+  "fps": 30,
+  "duration_s": 60,
+  "total_frames": 1800,
+  "last_frame": 1799,
+  "canvas": {"w": 1280, "h": 720},
+  "chart_scene": "S4",
+  "chart": {"ymin": 16, "ymax": 48, "samples": 5},
+  "speeds": [0.5, 1, 2],
+  "default_speed": 1,
+  "winds": ["W1", "W2", "W3", "W4"],
+  "modes": ["C", "S"],
+  "default_select": {"wind": "W1", "mode": "C"},
+  "scenes": [
+    {"id": "S1", "name": "开场", "from": 0, "to": 179, "beats": [30, 120], "title": "翱宇 D1"},
+    {"id": "S2", "name": "四轴机臂", "from": 180, "to": 419, "beats": [200, 300, 380], "title": "四轴机臂，一握起飞"},
+    {"id": "S3", "name": "折叠收纳", "from": 420, "to": 659, "beats": [440, 560, 620], "title": "折叠收纳，口袋尺寸"},
+    {"id": "S4", "name": "续航曲线", "from": 660, "to": 1019, "beats": [700, 840, 960], "title": "四档风速的续航曲线"},
+    {"id": "S5", "name": "四档风速", "from": 1020, "to": 1319, "beats": [1060, 1180, 1280], "title": "四档风速的续航均值"},
+    {"id": "S6", "name": "三项指标", "from": 1320, "to": 1499, "beats": [1350, 1420, 1470], "title": "三项硬指标"},
+    {"id": "S7", "name": "图传避障", "from": 1500, "to": 1639, "beats": [1520, 1600], "title": "图传与避障"},
+    {"id": "S8", "name": "认证清单", "from": 1640, "to": 1739, "beats": [1660, 1710], "title": "认证与交付清单"},
+    {"id": "S9", "name": "收尾", "from": 1740, "to": 1799, "beats": [1760], "title": "翱宇 D1 · 见到更远的风景"}
+  ],
+  "output_contract": {
+    "readout_template": "{sceneId} {sceneName} · 帧 {frame}/{last_frame} · {seconds:.2f}s · 分拍 {beatsShown}/{beatsTotal} · 字幕 {lang} · 风速 {wind} · 模式 {mode} · {speed}x · ck={ck}",
+    "badge_template": "{sceneId} {frame:04d}/{last_frame}",
+    "ck_pattern": "^[0-9a-f]{8}$",
+    "export_name_template": "AOYU_D1_{frame:04d}.png",
+    "fingerprint_count": 1800
+  },
+  "free_impl": ["渲染风格与配色", "指纹算法（只要 8 位小写十六进制且逐帧互异）", "DOM 样式与字号"]
+}

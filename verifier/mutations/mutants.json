@@ -1,0 +1,69 @@
+{
+  "note": "每条变异体只施一处定向破坏（find 必须在 solution 里唯一命中），跑验证器必须变红；声明 caught_by 只写应抓住它的用例名，便于核对漏网。",
+  "mutants": [
+    {
+      "id": "M1",
+      "title": "帧率写成 29 fps（总帧数变 1740，规格常量全错）",
+      "file": "solution/src/timeline.mjs",
+      "find": "export const FPS = 30;",
+      "replace": "export const FPS = 29;",
+      "caught_by": [
+        "test_03_state_matches_oracle_all_frames",
+        "test_04_readout_line_format"
+      ]
+    },
+    {
+      "id": "M2",
+      "title": "分拍一次全冒出来（镜首帧 beatsShown 就等于总数，逐件出现失效）",
+      "file": "solution/src/timeline.mjs",
+      "find": "for (const b of sc.beats) if (frame >= b) n += 1;",
+      "replace": "for (const b of sc.beats) if (frame >= b) n = sc.beats.length;",
+      "caught_by": [
+        "test_03_state_matches_oracle_all_frames",
+        "test_07_scene_buttons_jump_to_first_frame"
+      ]
+    },
+    {
+      "id": "M3",
+      "title": "字幕永远出中文（切 EN 只改读数行标签，字幕条不动）",
+      "file": "solution/src/timeline.mjs",
+      "find": "const sub = lang === 'en' ? (row.en || '') : (row.zh || '');",
+      "replace": "const sub = row.zh || '';",
+      "caught_by": [
+        "test_11_lang_toggle_bilingual",
+        "test_03_state_matches_oracle_all_frames"
+      ]
+    },
+    {
+      "id": "M4",
+      "title": "曲线不插值（永远取采样点左端，reveal 前进时曲线是台阶不是斜坡）",
+      "file": "solution/src/data.mjs",
+      "find": "values[k] = i0 >= arr.length - 1 ? a : lerp(a, b, t);",
+      "replace": "values[k] = i0 >= arr.length - 1 ? a : lerp(a, b, 0);",
+      "caught_by": [
+        "test_05_chart_series_matches_oracle"
+      ]
+    },
+    {
+      "id": "M5",
+      "title": "统计均值写死 41.8（改 CSV 不跟随，且脚本里出现素材数值字面量）",
+      "file": "solution/src/data.mjs",
+      "find": "const mean = meas.reduce((s, v) => s + v, 0) / n;",
+      "replace": "const mean = 41.8;",
+      "caught_by": [
+        "test_06_stats_match_oracle",
+        "test_19_no_hardcoded_csv_numbers"
+      ]
+    },
+    {
+      "id": "M6",
+      "title": "倍速不生效（播放循环忽略 speed，三档推进速度一样）",
+      "file": "solution/src/app.mjs",
+      "find": "S.frame = clampFrame(S.playFrom + Math.round(elapsed * FPS * S.speed));",
+      "replace": "S.frame = clampFrame(S.playFrom + Math.round(elapsed * FPS));",
+      "caught_by": [
+        "test_10_playback_speed_control"
+      ]
+    }
+  ]
+}

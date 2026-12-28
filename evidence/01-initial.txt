@@ -1,0 +1,8 @@
+# initial · starter 骨架当作答
+
+复跑命令：python3 scripts/run_matrix.py（会把 starter 装进 solution 再跑 verifier）
+期望：FAIL（必红）
+实跑：pytest exit=1 通过=5 失败=20 错误=0
+末行：20 failed, 5 passed in 246.71s (0:04:06)
+node 自测：exit=1 pass=0 fail=- (缺 solution/tests/timeline.test.mjs)
+失败用例：test_01_solution_files_present、test_02_boot_clean_and_dom_contract、test_03_state_matches_oracle_all_frames、test_04_readout_line_format、test_05_chart_series_matches_oracle、test_06_stats_match_oracle、test_07_scene_buttons_jump_to_first_frame、test_08_slider_scrub、test_09_play_advances_and_pauses、test_10_playback_speed_control、test_11_lang_toggle_bilingual、test_12_select_buttons_curve_focus、test_13_keyboard_shortcuts、test_14_pixel_determinism、test_15_export_png、test_16_scene_stagger_visible_in_pixels、test_17_distinct_colors、test_20_csv_mutation_changes_curve、test_21_fingerprint_ledger、test_23_no_console_errors_after_tour

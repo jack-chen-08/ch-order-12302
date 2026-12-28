@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<title>翱宇 D1 · 四轴航拍无人机产品介绍片（Visual Coding 出题参考成品）</title>
+<style>
+  :root { color-scheme: dark; }
+  html, body { margin: 0; padding: 0; background: #05090f; color: #dbe7f5;
+    font-family: "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif; }
+  main { max-width: 1280px; margin: 0 auto; padding: 14px 12px 26px; }
+  #stage { display: block; width: 100%; height: auto; border-radius: 10px;
+    background: #071424; box-shadow: 0 8px 30px rgba(0, 0, 0, .55); }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
+  button, a.dl { background: #12283c; color: #dbe7f5; border: 1px solid #24506f;
+    border-radius: 8px; padding: 6px 12px; font-size: 14px; cursor: pointer;
+    text-decoration: none; font-family: inherit; }
+  button:hover { border-color: #5fe3c0; }
+  button.on { background: #1d4a52; border-color: #5fe3c0; color: #9ff5e0; }
+  input[type=range] { flex: 1 1 340px; min-width: 240px; accent-color: #5fe3c0; }
+  #meta { margin-top: 10px; font-family: "DejaVu Sans Mono", Consolas, monospace;
+    font-size: 13px; color: #9fb6cf; }
+  #sub { margin-top: 6px; font-size: 13px; color: #7f98b3; }
+  .hint { margin-top: 8px; font-size: 12px; color: #6d849b; line-height: 1.7; }
+</style>
+</head>
+<body>
+<main>
+  <canvas id="stage" width="1280" height="720"></canvas>
+  <div class="bar">
+    <button id="play">播放</button>
+    <button id="pause">暂停</button>
+    <input id="frame" type="range" min="0" max="1799" step="1" value="0" aria-label="帧号">
+    <button id="export">导出 PNG</button>
+    <a id="download" class="dl" download>—</a>
+  </div>
+  <div class="bar">
+    <button class="scene-btn" data-scene="S1">S1</button>
+    <button class="scene-btn" data-scene="S2">S2</button>
+    <button class="scene-btn" data-scene="S3">S3</button>
+    <button class="scene-btn" data-scene="S4">S4</button>
+    <button class="scene-btn" data-scene="S5">S5</button>
+    <button class="scene-btn" data-scene="S6">S6</button>
+    <button class="scene-btn" data-scene="S7">S7</button>
+    <button class="scene-btn" data-scene="S8">S8</button>
+    <button class="scene-btn" data-scene="S9">S9</button>
+    <button id="lang-zh">中文</button>
+    <button id="lang-en">EN</button>
+  </div>
+  <div class="bar">
+    <button class="speed-btn" id="speed-05" data-speed="0.5">0.5x</button>
+    <button class="speed-btn" id="speed-1" data-speed="1">1x</button>
+    <button class="speed-btn" id="speed-2" data-speed="2">2x</button>
+    <button class="wind-btn" id="wind-w1" data-wind="W1">W1</button>
+    <button class="wind-btn" id="wind-w2" data-wind="W2">W2</button>
+    <button class="wind-btn" id="wind-w3" data-wind="W3">W3</button>
+    <button class="wind-btn" id="wind-w4" data-wind="W4">W4</button>
+    <button class="mode-btn" id="mode-c" data-mode="C">巡航 C</button>
+    <button class="mode-btn" id="mode-s" data-mode="S">运动 S</button>
+  </div>
+  <div id="meta">—</div>
+  <div id="sub"></div>
+  <div class="hint">
+    快捷键：空格 播放/暂停 · ← / → 单帧 · Shift+← / Shift+→ 十帧 · 1–9 跳镜 ·
+    L 中英字幕 · E 导出当前帧 PNG。焦点在滑块等输入控件上时不响应快捷键。
+  </div>
+</main>
+<script type="module" src="./src/app.mjs"></script>
+</body>
+</html>

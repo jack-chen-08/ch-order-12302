@@ -1,0 +1,7 @@
+# variant · 另一套实现（线性扫描 + filter 计分拍 + JSON 载荷指纹）
+
+复跑命令：python3 scripts/run_matrix.py（把 verifier/variant/overlay/src/{timeline,data}.mjs 盖到 solution/src/ 再跑 verifier）
+期望：全部通过（exit 0）
+实跑：pytest exit=0 通过=25 失败=0 错误=0
+末行：25 passed in 22.71s
+node 自测：exit=0 pass=29 fail=0 (# duration_ms 315.864801)

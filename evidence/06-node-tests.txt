@@ -1,0 +1,188 @@
+复跑命令：cd solution && node --test tests/timeline.test.mjs
+期望末行：# fail 0
+实跑 exit=0
+
+TAP version 13
+# Subtest: T01 成片规格常量：30fps × 60s = 1800 帧，0..1799，1280×720
+ok 1 - T01 成片规格常量：30fps × 60s = 1800 帧，0..1799，1280×720
+  ---
+  duration_ms: 5.788
+  type: 'test'
+  ...
+# Subtest: T02 九镜闭区间无缝，并集恰为 0..1799，镜数 9 且 id 有序
+ok 2 - T02 九镜闭区间无缝，并集恰为 0..1799，镜数 9 且 id 有序
+  ---
+  duration_ms: 3.8505
+  type: 'test'
+  ...
+# Subtest: T03 各镜分拍起始帧合法（from < beat <= to）且合计 22 个分拍
+ok 3 - T03 各镜分拍起始帧合法（from < beat <= to）且合计 22 个分拍
+  ---
+  duration_ms: 0.6756
+  type: 'test'
+  ...
+# Subtest: T04 clampFrame 边界与非法输入
+ok 4 - T04 clampFrame 边界与非法输入
+  ---
+  duration_ms: 0.3315
+  type: 'test'
+  ...
+# Subtest: T05 frameAt / secondsAt 互逆且取整口径明确
+ok 5 - T05 frameAt / secondsAt 互逆且取整口径明确
+  ---
+  duration_ms: 0.4542
+  type: 'test'
+  ...
+# Subtest: T06 镜首帧定位 sceneFirstFrame
+ok 6 - T06 镜首帧定位 sceneFirstFrame
+  ---
+  duration_ms: 0.4499
+  type: 'test'
+  ...
+# Subtest: T07 分拍计数口径：起始帧 <= 当前帧计数，镜首恒为 0
+ok 7 - T07 分拍计数口径：起始帧 <= 当前帧计数，镜首恒为 0
+  ---
+  duration_ms: 0.5786
+  type: 'test'
+  ...
+# Subtest: T08 分拍淡入：0 帧前为 0，+9 帧为 0.5，+18 帧起为 1
+ok 8 - T08 分拍淡入：0 帧前为 0，+9 帧为 0.5，+18 帧起为 1
+  ---
+  duration_ms: 0.4242
+  type: 'test'
+  ...
+# Subtest: T09 全片进度 = 帧号 / 1800（帧 900 恰为 0.5）
+ok 9 - T09 全片进度 = 帧号 / 1800（帧 900 恰为 0.5）
+  ---
+  duration_ms: 0.8333
+  type: 'test'
+  ...
+# Subtest: T10 镜内进度：首帧 0、末帧 1、夹紧
+ok 10 - T10 镜内进度：首帧 0、末帧 1、夹紧
+  ---
+  duration_ms: 1.1108
+  type: 'test'
+  ...
+# Subtest: T11 parseCsv：缺列必须抛错，注释行与空行跳过
+ok 11 - T11 parseCsv：缺列必须抛错，注释行与空行跳过
+  ---
+  duration_ms: 1.9016
+  type: 'test'
+  ...
+# Subtest: T12 seriesFrom：8 条曲线 × 5 点，键为 风速-模式，采样点连续
+ok 12 - T12 seriesFrom：8 条曲线 × 5 点，键为 风速-模式，采样点连续
+  ---
+  duration_ms: 0.988
+  type: 'test'
+  ...
+# Subtest: T13 chartAt：仅 S4 非空，首帧可见全部首点，末帧为末点
+ok 13 - T13 chartAt：仅 S4 非空，首帧可见全部首点，末帧为末点
+  ---
+  duration_ms: 0.8503
+  type: 'test'
+  ...
+# Subtest: T14 chartAt：线性插值（S4 中点落在采样点 2 与 3 之间）
+ok 14 - T14 chartAt：线性插值（S4 中点落在采样点 2 与 3 之间）
+  ---
+  duration_ms: 1.345
+  type: 'test'
+  ...
+# Subtest: T15 groupStats：8 组均值与对 46.0 标称的最大绝对偏差
+ok 15 - T15 groupStats：8 组均值与对 46.0 标称的最大绝对偏差
+  ---
+  duration_ms: 0.5942
+  type: 'test'
+  ...
+# Subtest: T16 stateAt 默认值：zh / 1x / W1-C / chart 仅 S4 非空
+ok 16 - T16 stateAt 默认值：zh / 1x / W1-C / chart 仅 S4 非空
+  ---
+  duration_ms: 1.0953
+  type: 'test'
+  ...
+# Subtest: T17 读数行格式（含 ck，倍速写法 0.5x / 1x / 2x）
+ok 17 - T17 读数行格式（含 ck，倍速写法 0.5x / 1x / 2x）
+  ---
+  duration_ms: 0.4907
+  type: 'test'
+  ...
+# Subtest: T18 角标：四位补零帧号
+ok 18 - T18 角标：四位补零帧号
+  ---
+  duration_ms: 0.4556
+  type: 'test'
+  ...
+# Subtest: T19 指纹：8 位小写十六进制，同帧同值，相邻帧不同
+ok 19 - T19 指纹：8 位小写十六进制，同帧同值，相邻帧不同
+  ---
+  duration_ms: 4.449199
+  type: 'test'
+  ...
+# Subtest: T20 全片 1800 帧指纹两两不同
+ok 20 - T20 全片 1800 帧指纹两两不同
+  ---
+  duration_ms: 37.036199
+  type: 'test'
+  ...
+# Subtest: T21 切语言只改 lang/sub，其余字段不变；英文为纯 ASCII
+ok 21 - T21 切语言只改 lang/sub，其余字段不变；英文为纯 ASCII
+  ---
+  duration_ms: 0.5876
+  type: 'test'
+  ...
+# Subtest: T22 档位：切风速/模式改 activeSeries 与 ck，曲线数据不变
+ok 22 - T22 档位：切风速/模式改 activeSeries 与 ck，曲线数据不变
+  ---
+  duration_ms: 0.3579
+  type: 'test'
+  ...
+# Subtest: T23 倍速：0.5/1/2 三档写入状态并进 ck；非法值回落 1x
+ok 23 - T23 倍速：0.5/1/2 三档写入状态并进 ck；非法值回落 1x
+  ---
+  duration_ms: 0.6706
+  type: 'test'
+  ...
+# Subtest: T24 非法输入一律回落默认，不抛异常
+ok 24 - T24 非法输入一律回落默认，不抛异常
+  ---
+  duration_ms: 0.4122
+  type: 'test'
+  ...
+# Subtest: T25 状态幂等：同一帧两次计算完全一致（便于逐帧复现）
+ok 25 - T25 状态幂等：同一帧两次计算完全一致（便于逐帧复现）
+  ---
+  duration_ms: 1.9022
+  type: 'test'
+  ...
+# Subtest: T26 源码卫生：禁止 Math.random / Date.now / performance.now 参与画面
+ok 26 - T26 源码卫生：禁止 Math.random / Date.now / performance.now 参与画面
+  ---
+  duration_ms: 15.61
+  type: 'test'
+  ...
+# Subtest: T27 源码卫生：无任何外部资源（CDN / 远程字体 / 远程图片 / http 引用）
+ok 27 - T27 源码卫生：无任何外部资源（CDN / 远程字体 / 远程图片 / http 引用）
+  ---
+  duration_ms: 62.203098
+  type: 'test'
+  ...
+# Subtest: T28 源码卫生：CSV 数值不得硬编码进实现
+ok 28 - T28 源码卫生：CSV 数值不得硬编码进实现
+  ---
+  duration_ms: 23.423699
+  type: 'test'
+  ...
+# Subtest: T29 素材自洽：字幕 9 镜齐全、数据 8 组齐全、SVG 线框写的是 1800 帧
+ok 29 - T29 素材自洽：字幕 9 镜齐全、数据 8 组齐全、SVG 线框写的是 1800 帧
+  ---
+  duration_ms: 3.6991
+  type: 'test'
+  ...
+1..29
+# tests 29
+# suites 0
+# pass 29
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 410.239587

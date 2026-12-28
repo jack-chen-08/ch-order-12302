@@ -1,0 +1,42 @@
+# mutants · 6 条定向破坏（每条都必须被 verifier 抓红）
+
+复跑命令：python3 scripts/run_matrix.py --only mutants（逐条施改变异体后跑 verifier）
+期望：6/6 全部被抓（每条 exit != 0）
+实跑：6/6 抓到（红），漏网 0 条
+
+M1 帧率写成 29 fps（总帧数变 1740，规格常量全错）
+  改动：solution/src/timeline.mjs :: 'export const FPS = 30;' → 'export const FPS = 29;'
+  pytest exit=1 通过=15 失败=10 → 抓到（红）
+  声明应抓用例命中：['test_03_state_matches_oracle_all_frames', 'test_04_readout_line_format']
+  失败用例：test_02_boot_clean_and_dom_contract、test_03_state_matches_oracle_all_frames、test_04_readout_line_format、test_07_scene_buttons_jump_to_first_frame、test_08_slider_scrub、test_11_lang_toggle_bilingual、test_13_keyboard_shortcuts、test_14_pixel_determinism、test_16_scene_stagger_visible_in_pixels、test_21_fingerprint_ledger
+
+M2 分拍一次全冒出来（镜首帧 beatsShown 就等于总数，逐件出现失效）
+  改动：solution/src/timeline.mjs :: 'for (const b of sc.beats) if (frame >= b) n += 1;' → 'for (const b of sc.beats) if (frame >= b) n = sc.beats.lengt'
+  pytest exit=1 通过=22 失败=3 → 抓到（红）
+  声明应抓用例命中：['test_03_state_matches_oracle_all_frames']
+  失败用例：test_03_state_matches_oracle_all_frames、test_04_readout_line_format、test_08_slider_scrub
+
+M3 字幕永远出中文（切 EN 只改读数行标签，字幕条不动）
+  改动：solution/src/timeline.mjs :: "const sub = lang === 'en' ? (row.en || '') : (row.zh || '');" → "const sub = row.zh || '';"
+  pytest exit=1 通过=22 失败=3 → 抓到（红）
+  声明应抓用例命中：['test_11_lang_toggle_bilingual']
+  失败用例：test_11_lang_toggle_bilingual、test_13_keyboard_shortcuts、test_14_pixel_determinism
+
+M4 曲线不插值（永远取采样点左端，reveal 前进时曲线是台阶不是斜坡）
+  改动：solution/src/data.mjs :: 'values[k] = i0 >= arr.length - 1 ? a : lerp(a, b, t);' → 'values[k] = i0 >= arr.length - 1 ? a : lerp(a, b, 0);'
+  pytest exit=1 通过=23 失败=2 → 抓到（红）
+  声明应抓用例命中：['test_05_chart_series_matches_oracle']
+  失败用例：test_05_chart_series_matches_oracle、test_12_select_buttons_curve_focus
+
+M5 统计均值写死 41.8（改 CSV 不跟随，且脚本里出现素材数值字面量）
+  改动：solution/src/data.mjs :: 'const mean = meas.reduce((s, v) => s + v, 0) / n;' → 'const mean = 41.8;'
+  pytest exit=1 通过=23 失败=2 → 抓到（红）
+  声明应抓用例命中：['test_06_stats_match_oracle']
+  失败用例：test_06_stats_match_oracle、test_20_csv_mutation_changes_curve
+
+M6 倍速不生效（播放循环忽略 speed，三档推进速度一样）
+  改动：solution/src/app.mjs :: 'S.frame = clampFrame(S.playFrom + Math.round(elapsed * FPS *' → 'S.frame = clampFrame(S.playFrom + Math.round(elapsed * FPS))'
+  pytest exit=1 通过=24 失败=1 → 抓到（红）
+  声明应抓用例命中：['test_10_playback_speed_control']
+  失败用例：test_10_playback_speed_control
+
